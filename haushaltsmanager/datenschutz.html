@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Haushaltsmanager</title>
+<style>
+  :root { --text: #1d1d1f; --muted: #5f6368; --accent: #1f4e79; --bg: #ffffff; --card: #eef4fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #ececec; --muted: #a8a8a8; --accent: #8db8e0; --bg: #15171c; --card: #1d2633; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin-top: 2em; color: var(--accent); }
+  .stand { color: var(--muted); margin: 0 0 24px; }
+  .kurz { background: var(--card); border-radius: 12px; padding: 16px 20px; }
+  .kurz ul { margin: 0; padding-left: 20px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+
+<!-- Entwurf 2026-12-14, gleicher Inhalt wie in der App (lib/features/sync/domain/privacy_text.dart, Stand 2026-12-14).
+     Vor dem Hochladen mit der Compliance abstimmen. -->
+
+<h1>Datenschutzerklärung</h1>
+<p class="stand">App „Haushaltsmanager“ · Stand: 14. Dezember 2026</p>
+
+<div class="kurz">
+  <strong>Kurz gesagt:</strong>
+  <ul>
+    <li>Deine Einträge bleiben auf deinem Handy. Wir erhalten <strong>keine Finanzdaten</strong> von dir.</li>
+    <li>Kein Konto, keine Registrierung, keine Werbeanzeigen, keine Analyse- oder Tracking-Dienste.</li>
+    <li>Nur wenn du selbst Handys über den Server verbindest oder Neuigkeiten einschaltest, gehen Daten an Google – verschlüsselt bzw. nur eine technische Kennung.</li>
+  </ul>
+</div>
+
+<h2>1. Wer ist verantwortlich?</h2>
+<p>Anbieter der App: Wjatscheslaw Irismetow · Irismetow Capital, Karlstr. 17, 06366 Köthen (Anhalt). E-Mail: <a href="mailto:irismetoww@gmail.com">irismetoww@gmail.com</a>.
+Dein Finanzberater ist dein Ansprechpartner, sieht deine Einträge aber nicht. Weitere Angaben: <a href="../impressum.html">Impressum</a>.</p>
+
+<h2>2. Nutzung ohne Verbindung</h2>
+<p>Alles, was du einträgst (Beträge, Kategorien, Notizen, Kassenbon-Fotos), wird nur auf deinem Handy gespeichert.
+Für die Kassenbon-Erkennung und den QR-Scanner nutzt die App Google ML Kit; die Erkennung läuft auf dem Handy.
+Google erhält dabei technische Diagnosedaten (Gerätemodell, App-Version, eine Installationskennung, Fehler- und Leistungswerte), aber keine Bilder und keine Texte.
+Rechtsgrundlage: unser berechtigtes Interesse an einer funktionierenden App (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+<h2>3. Haushalt im WLAN</h2>
+<p>Verbindest du Handys im WLAN, gehen die Daten verschlüsselt direkt von Handy zu Handy im selben Netz. Es ist kein Server beteiligt, wir erhalten nichts.</p>
+
+<h2>4. Haushalt über den Server</h2>
+<p>Wählst du den Abgleich über den Server, werden deine Einträge auf deinem Handy verschlüsselt (AES-256) und dann zu Google Firebase übertragen.
+Den Schlüssel haben nur die Handys deines Haushalts; weder wir noch Google können den Inhalt lesen.
+Außerdem werden zufällige Kennungen (Haushalt, Gerät, Datensätze) und Änderungszeitpunkte gespeichert, ohne Name oder Kontaktdaten. Technisch bedingt erhält Google deine IP-Adresse.</p>
+<p>Dienst: Google Firebase (Cloud Firestore, Firebase Authentication) von Google Ireland Limited bzw. Google LLC.
+Die Daten liegen in Frankfurt (EU); die anonyme Anmeldung läuft über Server in den USA. Die Übermittlung in die USA stützt sich auf das EU-US Data Privacy Framework.</p>
+<p>Rechtsgrundlage: Bereitstellung der von dir gewählten Funktion (Art. 6 Abs. 1 lit. b DSGVO).
+Löschung: Unter „Haushalt verbinden“ kannst du jederzeit trennen oder den Haushalt für alle auflösen; dann werden die Daten vom Server gelöscht. Die Daten auf deinem Handy bleiben erhalten.</p>
+
+<h2>5. Neuigkeiten von deinem Berater</h2>
+<p>Nur wenn du die Neuigkeiten einschaltest, vergibt Google (Firebase Cloud Messaging) deinem Handy eine technische Kennung, damit Benachrichtigungen ankommen. Wir erfahren dabei nicht, wer du bist.
+Rechtsgrundlage: deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Schaltest du die Neuigkeiten in den Einstellungen aus, wird die Kennung gelöscht.
+Die Einwilligung kannst du ab 16 Jahren selbst geben.</p>
+
+<h2>6. Kontakt zum Berater</h2>
+<p>Tippst du auf einen Kontakt-Knopf (z. B. WhatsApp, Anruf, E-Mail), öffnet sich die jeweilige App. Was du dort schreibst, geht an deinen Berater und den jeweiligen Dienst; dafür gelten deren Datenschutzbestimmungen.</p>
+
+<h2>7. Deine Rechte</h2>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde.
+Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen. Da wir keine Daten erhalten, die dich erkennen lassen, können wir Anfragen meist nur allgemein beantworten.</p>
+
+<h2>8. Sicherheit</h2>
+<p>Wer den Kopplungs-QR-Code sieht, kann deinem Haushalt beitreten: Zeige ihn nur Personen, die mitnutzen sollen.
+Gehen alle Handys des Haushalts verloren, kann der Schlüssel nicht wiederhergestellt werden – lege deshalb ab und zu eine Datensicherung an.</p>
+
+</main>
+</body>
+</html>
